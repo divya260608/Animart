@@ -1,0 +1,293 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+header {
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid #D4AF37;
+}
+
+.logo img {
+    width: 800px;
+    height: 150px;
+    object-fit: contain;
+}
+
+header h1 {
+    color: #D4AF37;
+    margin: 10px;
+    font-size: 32px;
+}
+
+header p {
+    color: white;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: #D4AF37;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* HOME */
+
+.welcome {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #1A1A1A;
+}
+
+.welcome h2 {
+    color: #D4AF37;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #D4AF37;
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* PRODUCTS */
+
+#products {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+#products h2 {
+    color: #D4AF37;
+    margin-bottom: 30px;
+}
+
+.category-title {
+    color: #D4AF37;
+    text-align: left;
+    margin: 35px 10px 20px;
+    font-size: 24px;
+    border-bottom: 1px solid #D4AF37;
+    padding-bottom: 10px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.product {
+    background-color: #222222;
+    border: 1px solid #D4AF37;
+    width: 230px;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #D4AF37;
+}
+
+.product img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product h3 {
+    color: #D4AF37;
+    margin: 15px 0;
+}
+
+.product p {
+    margin-bottom: 15px;
+}
+
+/* BUTTONS */
+
+button {
+    background-color: #D4AF37;
+    color: black;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: white;
+}
+
+/* CART */
+
+#cart {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+#cart h2 {
+    color: #D4AF37;
+    margin-bottom: 30px;
+}
+
+#cart-items {
+    max-width: 700px;
+    margin: auto;
+}
+
+.cart-item {
+    background-color: #222222;
+    border: 1px solid #D4AF37;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.cart-item h3 {
+    color: #D4AF37;
+    margin-bottom: 8px;
+}
+
+.quantity button {
+    padding: 7px 12px;
+    margin: 3px;
+}
+
+.remove {
+    background-color: #B22222;
+    color: white;
+}
+
+.total {
+    max-width: 700px;
+    margin: 25px auto;
+    background-color: #222222;
+    padding: 20px;
+    border: 1px solid #D4AF37;
+    border-radius: 8px;
+    text-align: right;
+    line-height: 2;
+}
+
+.total h3 {
+    color: #D4AF37;
+}
+
+/* CUSTOMER DETAILS */
+
+#checkout {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+#checkout h2 {
+    color: #D4AF37;
+    margin-bottom: 30px;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    background-color: #222222;
+    padding: 25px;
+    border: 1px solid #D4AF37;
+    border-radius: 10px;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    background-color: #111111;
+    color: white;
+    border: 1px solid #D4AF37;
+    border-radius: 5px;
+}
+
+form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+form h3 {
+    color: #D4AF37;
+    margin: 20px 0 10px;
+}
+
+form button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.note {
+    color: #CCCCCC;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* ORDER MESSAGE */
+
+#message {
+    color: #D4AF37;
+    max-width: 500px;
+    margin: 25px auto;
+    line-height: 2;
+}
+
+/* ABOUT AND CONTACT */
+
+#about,
+#contact {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+#about h2,
+#contact h2 {
+    color: #D4AF37;
+    margin-bottom: 20px;
+}
